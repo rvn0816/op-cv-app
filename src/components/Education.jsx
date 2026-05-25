@@ -3,7 +3,7 @@ import '../styles/Education.css';
 function Education({ educationEntries, isEducationEditMode, onChange, onSubmit, onEdit, addEducationEntry }) {
     if (isEducationEditMode) {
         return (
-            <div className="section-container">
+            <form onSubmit={onSubmit} className="section-container">
                 <h2>Educational Background</h2>
                 {educationEntries.map((entry) => (
                     <div key={entry.id} className="education-form-group">
@@ -41,9 +41,9 @@ function Education({ educationEntries, isEducationEditMode, onChange, onSubmit, 
                         </label>
                     </div>
                 ))}
-                <button type="submit" onClick={onSubmit} className="btn-submit">Save Education</button>
+                <button type="submit" className="btn-submit">Save Education</button>
                 <button type="button" onClick={addEducationEntry} className="btn-add">Add Education Entry</button>
-            </div>
+            </form>
         );
     }
 

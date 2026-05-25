@@ -25,7 +25,8 @@ export default function App() {
     });
   };
 
-  const handleGeneralSubmit = () => {
+  const handleGeneralSubmit = (event) => {
+    event.preventDefault();
     setIsEditMode(false);
   };
 
@@ -67,7 +68,9 @@ export default function App() {
     ])
   };
 
-  const handleEducationSubmit = () => {
+  const handleEducationSubmit = (event) => {
+    event.preventDefault();
+
     const cleanedEntries = educationEntries.filter(
       (entry) => entry.schoolName.trim() !== '' &&
         entry.titleOfStudy.trim() !== '' &&
@@ -116,7 +119,10 @@ export default function App() {
     ])
   }
 
-  const handleExperienceSubmit = () => {
+  const handleExperienceSubmit = (event) => {
+    event.preventDefault();
+
+
     const cleanedEntries = experienceEntries.filter(
       (entry) => entry.companyName.trim() !== '' &&
         entry.positionTitle.trim() !== '' &&

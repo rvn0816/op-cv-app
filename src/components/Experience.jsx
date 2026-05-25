@@ -3,7 +3,7 @@ import '../styles/Experience.css';
 function Experience({ experienceEntries, isExperienceEditMode, onChange, onEdit, onSubmit, addExperienceEntry}) {
     if (isExperienceEditMode) {
         return (
-            <div className="section-container">
+            <form onSubmit={onSubmit} className="section-container">
                 <h2>Practical Experience</h2>
                 {experienceEntries.map((entry) => (
                     <div key={entry.id} className="experience-form-group">
@@ -40,9 +40,9 @@ function Experience({ experienceEntries, isExperienceEditMode, onChange, onEdit,
                         </label>
                     </div>
                 ))}
-                <button type="submit" onClick={onSubmit} className="btn-submit">Save Experience</button>
+                <button type="submit" className="btn-submit">Save Experience</button>
                 <button type="button" onClick={addExperienceEntry} className="btn-add">Add Experience Entry</button>
-            </div>
+            </form>
         )
     };
 

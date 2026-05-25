@@ -1,0 +1,93 @@
+.section-container {
+    width: 80%;
+    max-width: 800px;
+    margin: 2rem auto;
+    background-color: var(--bg-card);
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.section-container h2 {
+    margin-top: 0;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.cv-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px dashed var(--border-color);
+
+    & label {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        color: var(--text-main);
+        font-size: 0.95rem;
+        font-weight: 600;
+    }
+}
+
+.cv-form-group input[type="text"],
+.cv-form-group input[type="email"] {
+    padding: 0.75rem;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: #fafafa;
+    transition: all 0.2 ease-in-out;
+}
+
+.cv-form-group input[type="text"]:focus,
+.cv-form-group input[type="email"]:focus {
+    outline: none;
+    border-color: var(--primary);
+    background-color: var(--bg-card);
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.15);
+}
+
+button {
+    cursor: pointer;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: var(--radius);
+    border: none;
+    transition: background-color 0.2s ease, transform 0.1 ease;
+    margin-inline-end: 0.75rem;
+    
+    &:active {
+        transform: scale(0.98);
+    }
+}
+
+.btn-submit {
+    background-color: var(--success);
+    color: white;
+
+    &:hover {
+        background-color: var(--success-hover);
+    }
+}
+
+.cv-preview {
+    margin-bottom: 1.5rem;
+
+    & p {
+        margin: 0.5rem 0;
+        line-height: 1.6;
+    }
+
+    & hr {
+        border: 0;
+        height: 1px;
+        background: var(--border-color);
+        margin-top: 1.5rem;
+    }
+}
